@@ -213,6 +213,7 @@ section {
 .chart-item {
   text-align: center;
   width: 15%;
+  max-width: 180px;
   position: relative;
   flex-shrink: 0;
   @media (max-width: 768px) {
